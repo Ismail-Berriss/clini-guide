@@ -1,0 +1,23 @@
+{
+  "CRP": {
+    "mean": 1.0,
+    "std": 1.5,
+    "unit": "mg/L"
+  },
+  "ESR_MALE": {
+    "formula": "age / 2",
+    "unit": "mm/hr"
+  },
+  "ESR_FEMALE": {
+    "formula": "(age + 10) / 2",
+    "unit": "mm/hr"
+  },
+  "RF": {
+    "positive_threshold": 14,
+    "unit": "IU/mL"
+  },
+  "anti-CCP": {
+    "positive_threshold": 25,
+    "unit": "U/mL"
+  }
+}

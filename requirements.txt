@@ -1,0 +1,23 @@
+# Core
+langchain
+langgraph
+langchain-google-genai
+langchain-chroma
+chromadb
+sentence-transformers
+langchain-community
+langchain-huggingface
+
+# Tools
+torch
+scipy
+
+# App
+streamlit
+
+# Utils
+python-dotenv
+pdfplumber
+PyPDF2
+
+# -e .

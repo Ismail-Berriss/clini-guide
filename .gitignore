@@ -1,0 +1,5 @@
+venv/
+.env
+*.egg-info/
+knowledge_base/vectorstore/
+src/knowledge_base/vectorstore/

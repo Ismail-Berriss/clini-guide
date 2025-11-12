@@ -1,0 +1,26 @@
+[
+  {
+    "age": 48,
+    "sex": "F",
+    "symptoms": ["joint_pain", "morning_stiffness > 30 min", "symmetrical_swelling"],
+    "labs": {"CRP": 14.2, "ESR": 42},
+    "imaging_notes": "synovitis in MCP joints, no cartilage loss",
+    "condition": "rheumatoid_arthritis"
+  },
+  {
+    "age": 68,
+    "sex": "M",
+    "symptoms": ["joint_pain_worsens_with_activity", "morning_stiffness < 30 min"],
+    "labs": {"CRP": 2.1, "ESR": 18},
+    "imaging_notes": "cartilage thinning in knee, osteophytes present",
+    "condition": "osteoarthritis"
+  },
+  {
+    "age": 55,
+    "sex": "F",
+    "symptoms": ["joint_pain", "morning_stiffness ~20 min"],
+    "labs": {"CRP": 6.8, "ESR": 28},
+    "imaging_notes": "mild cartilage loss and slight synovitis",
+    "condition": "unclear"
+  }
+]
